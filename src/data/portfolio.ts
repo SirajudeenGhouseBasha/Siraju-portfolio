@@ -62,6 +62,7 @@ export const SITE_META = {
   email: "mailto:sirajudeenghousebasha@gmail.com",
   emailLabel: "sirajudeenghousebasha@gmail.com",
   bookingUrl: "https://cal.com/sirajudeen",
+  phoneTel: "tel:+919677566620",
   githubUrl: "https://github.com/SirajudeenGhouseBasha",
   location: "India / UAE",
   buildTag: "v3.0.0",
@@ -573,5 +574,5 @@ export const CONTACT_CONTENT = {
   heading: "Start a conversation",
   lead: "Available for systems architecture, approval-first automation, e-commerce engineering, and high-craft production web builds.",
   emailAction: "Email me",
-  callAction: "Book a call",
+  callAction: " call",
 };

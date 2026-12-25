@@ -49,9 +49,7 @@ export function ContactSection({ tone = "light" }: ContactSectionProps) {
               {CONTACT_CONTENT.emailAction}
             </a>
             <a
-              href={SITE_META.bookingUrl}
-              target="_blank"
-              rel="noopener noreferrer"
+              href={SITE_META.phoneTel}
               className={`inline-flex items-center justify-center border px-7 py-3.5 text-sm font-medium transition-colors hover:border-brass hover:bg-brass hover:text-graphite ${
                 isDark
                   ? "border-graphite-line text-ink-light"
