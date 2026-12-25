@@ -126,7 +126,7 @@ export function PlatformSection() {
 
         if (!leftPath || !rightPath || !leftBranchEl || !rightBranchEl || !hubEl) return;
 
-        // Initial compacted state radiating from the Job Assistant core
+        // Initial compacted state radiating from the AI Job Hunter core
         gsap.set([leftPath, rightPath], { drawSVG: "0%" });
         gsap.set([leftNode, rightNode], { opacity: 0, scale: 0.4, transformOrigin: "center" });
         gsap.set(leftBranchEl, { x: 110, y: -56, opacity: 0.12, scale: 0.94 });

@@ -8,7 +8,7 @@ export const size = {
 export const contentType = "image/png";
 
 export const alt =
-  "Sirajudeen — I design systems. Then I build all of them myself. Automated 24-hour Job Assistant SaaS and production web builds.";
+  "Sirajudeen — I design systems. Then I build all of them myself. AI Job Hunter, Sunlight, Alphamax, and AVK Law Chambers.";
 
 export default function OpenGraphImage() {
   return new ImageResponse(
@@ -49,7 +49,7 @@ export default function OpenGraphImage() {
             <span style={{ color: "#E7E5E0", fontWeight: 600 }}>Sirajudeen</span>
           </div>
           <span style={{ fontFamily: "monospace", fontSize: "18px" }}>
-            Node.js / PostgreSQL / Redis / BullMQ
+            TypeScript / PostgreSQL / BullMQ / Next.js
           </span>
         </div>
 
@@ -80,8 +80,8 @@ export default function OpenGraphImage() {
               maxWidth: "780px",
             }}
           >
-            Multi-tenant infrastructure, automated SaaS workflows, and
-            production web builds shipped solo.
+            Approval-first automation, made-to-order commerce pipelines,
+            scroll-driven cinema, and compliance-first web platforms.
           </div>
         </div>
 
@@ -104,10 +104,10 @@ export default function OpenGraphImage() {
               backgroundColor: "#181E27",
             }}
           >
-            job-assistant-saas
+            ai-job-hunter
           </div>
           <div
-            style={{ width: "36px", height: "2px", backgroundColor: "#C98A2E" }}
+            style={{ width: "24px", height: "2px", backgroundColor: "#C98A2E" }}
           />
           <div
             style={{
@@ -116,7 +116,7 @@ export default function OpenGraphImage() {
               color: "#E7E5E0",
             }}
           >
-            24h auto-apply
+            sunlight
           </div>
           <div
             style={{ width: "24px", height: "2px", backgroundColor: "#4C7A86" }}
@@ -128,7 +128,19 @@ export default function OpenGraphImage() {
               color: "#E7E5E0",
             }}
           >
-            recruiter-mail
+            alphamax
+          </div>
+          <div
+            style={{ width: "24px", height: "2px", backgroundColor: "#4C7A86" }}
+          />
+          <div
+            style={{
+              border: "1px solid #4C7A86",
+              padding: "10px 18px",
+              color: "#E7E5E0",
+            }}
+          >
+            avklawchambers.in
           </div>
         </div>
       </div>

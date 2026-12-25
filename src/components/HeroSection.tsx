@@ -169,7 +169,7 @@ export function HeroSection() {
             strokeDasharray="4 8"
           />
 
-          {/* Core Job Assistant hub to infrastructure edges */}
+          {/* Core AI Job Hunter hub to infrastructure edges */}
           <path
             data-hero-line
             d="M 1020 460 L 880 460 L 880 650 L 790 650"
@@ -196,7 +196,7 @@ export function HeroSection() {
             strokeOpacity="0.65"
           />
 
-          {/* Job Assistant hub branching outward to Auto-Apply and Recruiter Outreach */}
+          {/* AI Job Hunter hub branching outward to Match Worker and Approval Gate */}
           <path
             data-hero-line
             d="M 1020 460 L 1020 275 L 910 275"
@@ -210,7 +210,7 @@ export function HeroSection() {
             strokeWidth="1.75"
           />
 
-          {/* Auto-Apply sub-edges */}
+          {/* Match Worker sub-edges */}
           <path
             data-hero-line
             d="M 850 245 L 850 175 L 775 175"
@@ -226,7 +226,7 @@ export function HeroSection() {
             strokeOpacity="0.7"
           />
 
-          {/* Outreach sub-edges */}
+          {/* Approval Gate sub-edges */}
           <path
             data-hero-line
             d="M 1270 245 L 1270 175 L 1190 175"
@@ -242,7 +242,7 @@ export function HeroSection() {
             strokeOpacity="0.7"
           />
 
-          {/* Node: Job Assistant Core Hub (pulsing brass) */}
+          {/* Node: AI Job Hunter Core Hub (pulsing brass) */}
           <g data-hero-node>
             <circle
               data-hero-pulse
@@ -270,7 +270,7 @@ export function HeroSection() {
               fontSize="12.5"
               fontWeight="500"
             >
-              job-assistant
+              ai-job-hunter
             </text>
             <text
               x="966"
@@ -279,11 +279,11 @@ export function HeroSection() {
               fontFamily="var(--font-ibm-plex-mono), monospace"
               fontSize="10"
             >
-              saas / 24h engine
+              approval-first
             </text>
           </g>
 
-          {/* Node: Auto-Apply Engine (pulsing) */}
+          {/* Node: Match Worker (pulsing) */}
           <g data-hero-node>
             <circle
               data-hero-pulse
@@ -310,7 +310,7 @@ export function HeroSection() {
               fontFamily="var(--font-ibm-plex-mono), monospace"
               fontSize="12"
             >
-              auto-apply
+              match-worker
             </text>
             <text
               x="796"
@@ -319,11 +319,11 @@ export function HeroSection() {
               fontFamily="var(--font-ibm-plex-mono), monospace"
               fontSize="10"
             >
-              scrape / every 24h
+              6-factor score
             </text>
           </g>
 
-          {/* Node: Recruiter Mail (pulsing) */}
+          {/* Node: Approval Gate (pulsing) */}
           <g data-hero-node>
             <circle
               data-hero-pulse
@@ -350,7 +350,7 @@ export function HeroSection() {
               fontFamily="var(--font-ibm-plex-mono), monospace"
               fontSize="12"
             >
-              recruiter-mail
+              approval-gate
             </text>
             <text
               x="1214"
@@ -359,7 +359,7 @@ export function HeroSection() {
               fontFamily="var(--font-ibm-plex-mono), monospace"
               fontSize="10"
             >
-              direct outreach
+              sha-256 bound
             </text>
           </g>
 
@@ -381,7 +381,7 @@ export function HeroSection() {
               fontFamily="var(--font-ibm-plex-mono), monospace"
               fontSize="10"
             >
-              multi-cv
+              4 providers
             </text>
           </g>
           <g data-hero-node>
@@ -401,27 +401,27 @@ export function HeroSection() {
               fontFamily="var(--font-ibm-plex-mono), monospace"
               fontSize="10"
             >
-              dedupe guard
+              chrome mv3
             </text>
           </g>
           <g data-hero-node>
             <rect
               x="1136"
               y="156"
-              width="108"
+              width="116"
               height="34"
               fill="#12161C"
               stroke="#28323F"
               strokeWidth="1"
             />
             <text
-              x="1152"
+              x="1150"
               y="177"
               fill="#98A3B0"
               fontFamily="var(--font-ibm-plex-mono), monospace"
               fontSize="10"
             >
-              send pacing
+              official sites
             </text>
           </g>
           <g data-hero-node>
@@ -441,7 +441,7 @@ export function HeroSection() {
               fontFamily="var(--font-ibm-plex-mono), monospace"
               fontSize="10"
             >
-              audit log
+              no auto-send
             </text>
           </g>
 
@@ -517,13 +517,13 @@ export function HeroSection() {
               strokeWidth="1"
             />
             <text
-              x="1190"
+              x="1186"
               y="750"
               fill="#98A3B0"
               fontFamily="var(--font-ibm-plex-mono), monospace"
               fontSize="11"
             >
-              node.js
+              playwright
             </text>
           </g>
         </svg>
@@ -576,7 +576,7 @@ export function HeroSection() {
         <div
           ref={diagramMobileRef}
           className="mt-12 md:hidden"
-          aria-label="Job Assistant Platform architecture: core SaaS serving automated 24-hour apply and recruiter outreach"
+          aria-label="AI Job Hunter architecture: approval-first core serving match worker and exact-content approval gate"
         >
           <div className="border border-graphite-line bg-graphite-surface/85 p-4">
             <div
@@ -585,10 +585,10 @@ export function HeroSection() {
             >
               <span className="flex items-center gap-2 font-mono text-xs text-ink-light">
                 <span className="h-2 w-2 rounded-full bg-brass" aria-hidden="true" />
-                job-assistant
+                ai-job-hunter
               </span>
               <span className="font-mono text-[11px] text-ink-muted">
-                saas / 24h
+                approval-first
               </span>
             </div>
 
@@ -603,8 +603,8 @@ export function HeroSection() {
                   className="absolute -left-5 top-1/2 h-px w-5 bg-slate-teal"
                   aria-hidden="true"
                 />
-                <span className="font-mono text-xs text-ink-light">auto-apply</span>
-                <span className="font-mono text-[11px] text-ink-muted">multi-cv</span>
+                <span className="font-mono text-xs text-ink-light">match-worker</span>
+                <span className="font-mono text-[11px] text-ink-muted">6-factor</span>
               </div>
 
               <div
@@ -615,8 +615,8 @@ export function HeroSection() {
                   className="absolute -left-5 top-1/2 h-px w-5 bg-slate-teal"
                   aria-hidden="true"
                 />
-                <span className="font-mono text-xs text-ink-light">recruiter-mail</span>
-                <span className="font-mono text-[11px] text-ink-muted">outreach</span>
+                <span className="font-mono text-xs text-ink-light">approval-gate</span>
+                <span className="font-mono text-[11px] text-ink-muted">sha-256</span>
               </div>
             </div>
 
@@ -624,13 +624,13 @@ export function HeroSection() {
               data-mobile-node
               className="mt-4 flex flex-wrap gap-2 border-t border-graphite-line pt-3 font-mono text-[11px] text-ink-muted"
             >
-              <span>node.js</span>
+              <span>express 5</span>
               <span>/</span>
-              <span>postgresql</span>
-              <span>/</span>
-              <span>redis</span>
+              <span>prisma</span>
               <span>/</span>
               <span>bullmq</span>
+              <span>/</span>
+              <span>playwright</span>
             </div>
           </div>
         </div>
@@ -640,7 +640,7 @@ export function HeroSection() {
       <div className="relative z-10 mx-auto mt-10 flex w-full max-w-7xl flex-wrap items-center justify-between gap-4 border-t border-graphite-line/80 px-5 pt-5 font-mono text-xs text-ink-muted sm:px-8 lg:px-12">
         <span>{SITE_META.fullName}</span>
         <div className="flex flex-wrap items-center gap-6">
-          <span>Node.js / PostgreSQL / Redis / BullMQ</span>
+          <span>TypeScript / Express 5 / PostgreSQL / BullMQ / Next.js</span>
           <span className="text-brass">{SITE_META.buildTag}</span>
         </div>
       </div>
