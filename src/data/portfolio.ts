@@ -59,8 +59,8 @@ export const SITE_META = {
   description:
     "I design systems, then build all of them myself. Case studies across AI Job Hunter (approval-first job-hunting copilot), Sunlight (custom phone-case store and 13-state production pipeline), Alphamax (22s scrubbed venue film), and AVK Law Chambers.",
   url: "https://siraju.axevour.com",
-  email: "mailto:hello@sirajudeen.dev",
-  emailLabel: "hello@sirajudeen.dev",
+  email: "mailto:sirajudeenghousebasha@gmail.com",
+  emailLabel: "sirajudeenghousebasha@gmail.com",
   bookingUrl: "https://cal.com/sirajudeen",
   githubUrl: "https://github.com/SirajudeenGhouseBasha",
   location: "India / UAE",
