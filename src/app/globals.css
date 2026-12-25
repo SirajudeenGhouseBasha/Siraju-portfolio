@@ -147,3 +147,39 @@ body {
 .tabular-nums {
   font-variant-numeric: tabular-nums;
 }
+
+/* Clean print / PDF export for /recruiter */
+@media print {
+  .no-print,
+  .custom-cursor-layer,
+  .skip-link {
+    display: none !important;
+  }
+
+  body,
+  .print-light {
+    background: #ffffff !important;
+    color: #12161c !important;
+  }
+
+  .print-light * {
+    color: #12161c !important;
+    background-color: transparent !important;
+    border-color: #c9c5bc !important;
+  }
+
+  .instrument-grid-dark,
+  .instrument-grid-light {
+    background-image: none !important;
+  }
+
+  section,
+  article {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  a[href]::after {
+    content: none !important;
+  }
+}

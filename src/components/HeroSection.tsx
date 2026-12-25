@@ -169,7 +169,7 @@ export function HeroSection() {
             strokeDasharray="4 8"
           />
 
-          {/* Core Lyncs to infrastructure edges */}
+          {/* Core Job Assistant hub to infrastructure edges */}
           <path
             data-hero-line
             d="M 1020 460 L 880 460 L 880 650 L 790 650"
@@ -196,7 +196,7 @@ export function HeroSection() {
             strokeOpacity="0.65"
           />
 
-          {/* Lyncs hub branching outward to Bloom LMS and CaféOps ERP */}
+          {/* Job Assistant hub branching outward to Auto-Apply and Recruiter Outreach */}
           <path
             data-hero-line
             d="M 1020 460 L 1020 275 L 910 275"
@@ -210,7 +210,7 @@ export function HeroSection() {
             strokeWidth="1.75"
           />
 
-          {/* Bloom compliance / RTL sub-edges */}
+          {/* Auto-Apply sub-edges */}
           <path
             data-hero-line
             d="M 850 245 L 850 175 L 775 175"
@@ -226,7 +226,7 @@ export function HeroSection() {
             strokeOpacity="0.7"
           />
 
-          {/* CaféOps sub-edges */}
+          {/* Outreach sub-edges */}
           <path
             data-hero-line
             d="M 1270 245 L 1270 175 L 1190 175"
@@ -242,7 +242,7 @@ export function HeroSection() {
             strokeOpacity="0.7"
           />
 
-          {/* Node: Lyncs Core Hub (pulsing brass) */}
+          {/* Node: Job Assistant Core Hub (pulsing brass) */}
           <g data-hero-node>
             <circle
               data-hero-pulse
@@ -253,37 +253,37 @@ export function HeroSection() {
               strokeWidth="1.25"
             />
             <rect
-              x="936"
+              x="930"
               y="428"
-              width="168"
+              width="180"
               height="64"
               fill="#181E27"
               stroke="#C98A2E"
               strokeWidth="1.5"
             />
-            <circle cx="956" cy="460" r="4" fill="#C98A2E" />
+            <circle cx="950" cy="460" r="4" fill="#C98A2E" />
             <text
-              x="972"
+              x="966"
               y="456"
               fill="#E7E5E0"
               fontFamily="var(--font-ibm-plex-mono), monospace"
-              fontSize="13"
+              fontSize="12.5"
               fontWeight="500"
             >
-              lyncs-core
+              job-assistant
             </text>
             <text
-              x="972"
+              x="966"
               y="474"
               fill="#98A3B0"
               fontFamily="var(--font-ibm-plex-mono), monospace"
               fontSize="10"
             >
-              multi-tenant base
+              saas / 24h engine
             </text>
           </g>
 
-          {/* Node: Bloom LMS (pulsing) */}
+          {/* Node: Auto-Apply Engine (pulsing) */}
           <g data-hero-node>
             <circle
               data-hero-pulse
@@ -310,7 +310,7 @@ export function HeroSection() {
               fontFamily="var(--font-ibm-plex-mono), monospace"
               fontSize="12"
             >
-              bloom-lms
+              auto-apply
             </text>
             <text
               x="796"
@@ -319,11 +319,11 @@ export function HeroSection() {
               fontFamily="var(--font-ibm-plex-mono), monospace"
               fontSize="10"
             >
-              gulf / live
+              scrape / every 24h
             </text>
           </g>
 
-          {/* Node: CaféOps ERP (pulsing) */}
+          {/* Node: Recruiter Mail (pulsing) */}
           <g data-hero-node>
             <circle
               data-hero-pulse
@@ -350,7 +350,7 @@ export function HeroSection() {
               fontFamily="var(--font-ibm-plex-mono), monospace"
               fontSize="12"
             >
-              cafeops-erp
+              recruiter-mail
             </text>
             <text
               x="1214"
@@ -359,7 +359,7 @@ export function HeroSection() {
               fontFamily="var(--font-ibm-plex-mono), monospace"
               fontSize="10"
             >
-              india / live
+              direct outreach
             </text>
           </g>
 
@@ -381,14 +381,14 @@ export function HeroSection() {
               fontFamily="var(--font-ibm-plex-mono), monospace"
               fontSize="10"
             >
-              arabic / rtl
+              multi-cv
             </text>
           </g>
           <g data-hero-node>
             <rect
               x="892"
               y="156"
-              width="120"
+              width="124"
               height="34"
               fill="#12161C"
               stroke="#28323F"
@@ -401,7 +401,7 @@ export function HeroSection() {
               fontFamily="var(--font-ibm-plex-mono), monospace"
               fontSize="10"
             >
-              residency law
+              dedupe guard
             </text>
           </g>
           <g data-hero-node>
@@ -421,7 +421,7 @@ export function HeroSection() {
               fontFamily="var(--font-ibm-plex-mono), monospace"
               fontSize="10"
             >
-              pos / stock
+              send pacing
             </text>
           </g>
           <g data-hero-node>
@@ -441,7 +441,7 @@ export function HeroSection() {
               fontFamily="var(--font-ibm-plex-mono), monospace"
               fontSize="10"
             >
-              value bundle
+              audit log
             </text>
           </g>
 
@@ -576,7 +576,7 @@ export function HeroSection() {
         <div
           ref={diagramMobileRef}
           className="mt-12 md:hidden"
-          aria-label="Platform architecture summary: Lyncs core serving Bloom LMS and CaféOps ERP"
+          aria-label="Job Assistant Platform architecture: core SaaS serving automated 24-hour apply and recruiter outreach"
         >
           <div className="border border-graphite-line bg-graphite-surface/85 p-4">
             <div
@@ -585,10 +585,10 @@ export function HeroSection() {
             >
               <span className="flex items-center gap-2 font-mono text-xs text-ink-light">
                 <span className="h-2 w-2 rounded-full bg-brass" aria-hidden="true" />
-                lyncs-core
+                job-assistant
               </span>
               <span className="font-mono text-[11px] text-ink-muted">
-                multi-tenant
+                saas / 24h
               </span>
             </div>
 
@@ -603,8 +603,8 @@ export function HeroSection() {
                   className="absolute -left-5 top-1/2 h-px w-5 bg-slate-teal"
                   aria-hidden="true"
                 />
-                <span className="font-mono text-xs text-ink-light">bloom-lms</span>
-                <span className="font-mono text-[11px] text-ink-muted">gulf / live</span>
+                <span className="font-mono text-xs text-ink-light">auto-apply</span>
+                <span className="font-mono text-[11px] text-ink-muted">multi-cv</span>
               </div>
 
               <div
@@ -615,8 +615,8 @@ export function HeroSection() {
                   className="absolute -left-5 top-1/2 h-px w-5 bg-slate-teal"
                   aria-hidden="true"
                 />
-                <span className="font-mono text-xs text-ink-light">cafeops-erp</span>
-                <span className="font-mono text-[11px] text-ink-muted">india / live</span>
+                <span className="font-mono text-xs text-ink-light">recruiter-mail</span>
+                <span className="font-mono text-[11px] text-ink-muted">outreach</span>
               </div>
             </div>
 

@@ -5,14 +5,8 @@ export interface BuildStage {
   reference: string;
 }
 
-export interface ReferenceDomain {
-  range: string;
-  title: string;
-  focus: string;
-}
-
 export interface PlatformProduct {
-  id: "lyncs" | "bloom" | "cafeops";
+  id: "job-assistant" | "apply-engine" | "outreach-plane";
   name: string;
   role: string;
   region: string;
@@ -27,16 +21,19 @@ export interface PlatformProduct {
 export interface ClientWorkItem {
   id: string;
   name: string;
+  domain: string;
+  url: string;
   category: string;
   year: string;
   summary: string;
+  mindset: string;
   caseStudy: {
-    brief: string;
+    mindset: string;
     architecture: string;
     outcome: string;
   };
   stack: string[];
-  previewKind: "alphamax" | "invitation" | "avk";
+  previewKind: "avk" | "alphamax" | "sunlight";
   previewAlt: string;
 }
 
@@ -50,241 +47,332 @@ export interface InProgressItem {
   stack: string[];
 }
 
+export interface StackMatrixRow {
+  layer: string;
+  technologies: string[];
+  proof: string;
+}
+
+export const RECRUITER_CONTENT = {
+  title: "Sirajudeen — Recruiter Brief & Technical Stack",
+  description:
+    "Scannable technical profile for recruiters and hiring teams: stack matrix, shipped SaaS and production web builds, and solo engineering methodology.",
+  role: "Systems Architect & Solo SaaS Builder",
+  summary:
+    "Under-23 full-stack engineer who designs architecture, writes backend queues and databases, builds animated production interfaces, and deploys systems end to end without a team behind him.",
+  facts: [
+    { label: "Location", value: "India / UAE" },
+    { label: "Focus", value: "SaaS systems, backend automation, frontend craft" },
+    { label: "Core stack", value: "TypeScript / Node.js / PostgreSQL / Redis / Next.js" },
+    { label: "Availability", value: "Open to engineering & architecture roles" },
+  ],
+  stackHeading: "Technical stack and proof",
+  stackLead:
+    "Every technology below maps directly to a live system or architecture practice — no proficiency bars, no filler keywords.",
+  stackRows: [
+    {
+      layer: "Languages & core",
+      technologies: ["TypeScript", "JavaScript", "SQL", "HTML", "CSS"],
+      proof: "Typed service contracts, schema design, and semantic production interfaces across all builds.",
+    },
+    {
+      layer: "Backend & workers",
+      technologies: [
+        "Node.js",
+        "BullMQ",
+        "REST APIs",
+        "Scheduled Scrapers",
+        "Email Pipelines",
+      ],
+      proof: "Job Assistant Platform: automated 24-hour scrape, score, multi-CV apply, and recruiter email workers.",
+    },
+    {
+      layer: "Data & reliability",
+      technologies: [
+        "PostgreSQL",
+        "Redis",
+        "Idempotency Keys",
+        "Rate Limiting",
+        "Audit Logging",
+      ],
+      proof: "Per-user SaaS isolation, locks, duplicate-application guards, and CV-to-email traceability.",
+    },
+    {
+      layer: "Frontend & motion",
+      technologies: [
+        "Next.js 15",
+        "React 19",
+        "Tailwind CSS",
+        "GSAP",
+        "Lenis",
+      ],
+      proof: "alphamx.axevour.com (scrubbed video), avklawchambers.in (static SSG), sunlight.axevour.com.",
+    },
+    {
+      layer: "Architecture & ops",
+      technologies: [
+        "SOLID Boundaries",
+        "CAP Trade-offs",
+        "Static SSG",
+        "Accessibility",
+        "Compliance UX",
+        "Git / Vercel",
+      ],
+      proof: "35-section engineering reference, 9 adversarial revision cycles, Bar-compliant legal UX.",
+    },
+  ] satisfies StackMatrixRow[],
+  projectsHeading: "Shipped systems and live work",
+  projectsLead:
+    "Publicly shareable work only. Private client and current-employer systems are intentionally excluded.",
+};
+
 export const SITE_META = {
   name: "Sirajudeen",
   fullName: "Sirajudeen Ghouse Basha",
   title: "Sirajudeen — Systems Architect & Solo SaaS Builder",
   description:
-    "I design systems, then build all of them myself. One multi-tenant platform (Lyncs) powering Bloom LMS in the Gulf and CaféOps ERP in India, built solo before 23.",
+    "I design systems, then build all of them myself. Builder of the automated 24-hour Job Assistant SaaS platform and production web systems including avklawchambers.in, alphamx.axevour.com, and sunlight.axevour.com.",
   url: "https://sirajudeen.dev",
   email: "mailto:hello@sirajudeen.dev",
   emailLabel: "hello@sirajudeen.dev",
   bookingUrl: "https://cal.com/sirajudeen",
   githubUrl: "https://github.com/SirajudeenGhouseBasha",
-  location: "India / Gulf",
-  buildTag: "v2.0.0",
+  location: "India / UAE",
+  buildTag: "v2.2.0",
 };
 
 export const HERO_CONTENT = {
   headline: "I design systems. Then I build all of them myself.",
   subline:
-    "One developer. One multi-tenant platform. Two products live in two countries.",
-  primaryAction: "Inspect the platform",
+    "One developer. End-to-end architecture — from automated 24-hour SaaS pipelines to restraint-first production web builds.",
+  primaryAction: "Inspect the system",
   secondaryAction: "Email me",
 };
 
 export const BUILD_CONTENT = {
   heading: "The build",
-  lead: "Before turning 23, I architected, wrote, and shipped a multi-tenant SaaS platform carrying two live enterprise products without a team behind me.",
+  lead: "Before turning 23, I designed, built, and shipped full-stack SaaS automation and live production web systems solo — owning architecture, queues, interfaces, and deployment from scratch.",
   paragraphs: [
-    "Everything sits on Lyncs, a shared multi-tenant base I designed so separate products in different countries would not repeat the hard work of tenant isolation, identity, background queues, or region-aware caching. Building the foundation once meant a schema change or security rule improved both products at the same time.",
-    "Before writing production migration code for Bloom, I pushed the platform design through nine adversarial revision cycles — deliberately trying to break tenancy boundaries, cutover rollback paths, and residency assumptions until the architecture held up under scrutiny.",
-    "Along the way, I wrote a 35-section architecture reference covering SOLID boundaries, CAP theorem trade-offs, and Gulf data-residency law. That document governed a ten-stage solo build roadmap from bare database topology to two running products in production.",
+    "My default instinct is to replace brittle manual work with deterministic systems. When I built the automated Job Assistant Platform as a SaaS product, I did not treat it as a single script — I designed it around isolated user accounts, multi-CV vaults, scheduled 24-hour execution, duplicate-application guards, and direct recruiter email pipelines.",
+    "Before trusting any core automation or client system in production, I push the architecture through nine adversarial revision cycles — intentionally trying to break retry safety, tenant isolation, rate limits, and failure recovery until every edge case is accounted for.",
+    "A 35-section engineering reference covering SOLID boundaries, CAP theorem trade-offs, and strict data-isolation constraints guides how I write software. That reference underpins a ten-stage solo build roadmap from bare database schema to running scheduled workers and live web deployments.",
   ],
   ledgerTitle: "build-roadmap.log",
   ledgerVersion: "rev-09 / 35 sections",
   stages: [
     {
       stage: "01",
-      label: "Tenancy topology",
-      scope: "Tenant resolution, PostgreSQL isolation boundaries, key scoping",
+      label: "Data & user isolation",
+      scope: "Per-user schema scoping, multi-CV storage, strict access rules",
       reference: "sec 01–05",
     },
     {
       stage: "02",
       label: "Core API & contracts",
-      scope: "Domain boundaries, SOLID service layer, strict error taxonomy",
+      scope: "Domain boundaries, SOLID service layer, explicit error taxonomy",
       reference: "sec 06–10",
     },
     {
       stage: "03",
-      label: "Auth & RBAC engine",
-      scope: "Cross-tenant session isolation, scoped roles, audit trails",
+      label: "Auth & SaaS access",
+      scope: "Subscription gating, isolated sessions, user preference profiles",
       reference: "sec 11–14",
     },
     {
       stage: "04",
-      label: "Queues & cache plane",
-      scope: "Redis tenant namespacing, BullMQ idempotent workers, retries",
+      label: "Queues & 24h scheduler",
+      scope: "Redis locks, BullMQ recurring workers, backoff and retry safety",
       reference: "sec 15–19",
     },
     {
       stage: "05",
-      label: "Migration design",
-      scope: "Nine adversarial revision cycles, zero-loss rollback paths",
+      label: "Adversarial reviews",
+      scope: "Nine revision cycles breaking assumptions and duplicate paths",
       reference: "sec 20–23",
     },
     {
       stage: "06",
       label: "CAP & failure modes",
-      scope: "Consistency budgets, read-after-write guarantees, backoff rules",
+      scope: "Idempotency keys, crash recovery, partial-failure handling",
       reference: "sec 24–26",
     },
     {
       stage: "07",
-      label: "Data residency",
-      scope: "Gulf regional storage constraints, auditability, export controls",
+      label: "Privacy & boundaries",
+      scope: "Scoped credentials, CV protection, zero cross-user leakage",
       reference: "sec 27–30",
     },
     {
       stage: "08",
-      label: "Bloom LMS runtime",
-      scope: "Arabic/RTL workflows, nationalization compliance reporting",
+      label: "Discovery & matching",
+      scope: "Job scraping pipelines scored against profile and multi-CV vault",
       reference: "sec 31–32",
     },
     {
       stage: "09",
-      label: "CaféOps ERP runtime",
-      scope: "POS, inventory, billing bundle tuned for Indian hospitality",
+      label: "Apply & recruiter mail",
+      scope: "Automated 24h submissions paired with direct recruiter outreach",
       reference: "sec 33–34",
     },
     {
       stage: "10",
-      label: "Production cutover",
-      scope: "Observability, deployment automation, live multi-region operation",
+      label: "Production operations",
+      scope: "Traceable application logs, deliverability monitoring, deploys",
       reference: "sec 35",
     },
   ] satisfies BuildStage[],
 };
 
 export const PLATFORM_CONTENT = {
-  heading: "The platform",
-  lead: "One shared backbone branching into two distinct regional products. Scroll to trace how Bloom LMS and CaféOps ERP pull directly from Lyncs.",
+  heading: "The system",
+  lead: "My flagship solo SaaS: an automated job-application platform running every 24 hours. Scroll to trace how the core platform splits into automated discovery and recruiter outreach.",
   hub: {
-    id: "lyncs",
-    name: "Lyncs",
-    role: "Multi-tenant backbone",
-    region: "Shared core",
+    id: "job-assistant",
+    name: "Job Assistant Platform",
+    role: "Automated job-application SaaS",
+    region: "SaaS model",
     status: "live",
-    version: "core/v1.4",
+    version: "jobs/v1.0",
     summary:
-      "The shared multi-tenant infrastructure powering both products. Tenant resolution, database isolation, auth, queues, caching, and operational tooling live here once.",
+      "Released as a subscription SaaS where job seekers buy access, upload multiple tailored CVs, and set their profile and target preferences. Once configured, the platform runs a disciplined 24-hour cycle end to end.",
     details: [
-      "PostgreSQL tenant isolation with strict query scoping",
-      "Redis tenant-prefixed caching and rate limiting",
-      "BullMQ asynchronous job pipelines with retry isolation",
-      "Shared identity, permissions, and audit event streams",
+      "Job seekers purchase SaaS access and manage multiple CVs inside one vault",
+      "Matches every discovered listing to the user's profile, preferences, and strongest CV",
+      "PostgreSQL, Redis, and BullMQ isolate each user's schedule, quotas, and logs",
+      "Every submission and outreach email links directly back to the exact CV used",
     ],
     stack: ["Node.js", "PostgreSQL", "Redis", "BullMQ"],
   } satisfies PlatformProduct,
   branches: [
     {
-      id: "bloom",
-      name: "Bloom LMS",
-      role: "Enterprise learning management",
-      region: "Gulf region",
-      status: "live",
-      version: "bloom/v1.2",
+      id: "apply-engine",
+      name: "24h Discovery & Auto-Apply",
+      role: "Scheduled scraping and submission engine",
+      region: "Every 24 hours",
+      status: "active",
+      version: "worker/scrape-apply",
       branchSide: "left",
       summary:
-        "Built for Gulf enterprise clients where compliance is the product, not an afterthought. Designed around data-residency law, full Arabic/RTL fidelity, and nationalization-linked reporting.",
+        "Recurring workers scan and scrape relevant listings every 24 hours, score each opening against the seeker's profile and preferences, choose the best-matching CV variant, and automatically submit applications.",
       details: [
-        "Regional data-residency boundaries baked into tenant provisioning",
-        "Native Arabic and right-to-left interface and document layouts",
-        "Nationalization-linked compliance tracking and audit-ready exports",
+        "Automated 24-hour scrape, filter, and relevance scoring pipeline",
+        "Idempotent duplicate-application guards prevent submitting twice",
+        "Per-user rate limiting and retry isolation keep failures contained",
       ],
-      stack: ["RTL / Arabic", "Residency Law", "Compliance Reports", "Lyncs"],
+      stack: ["24h Scheduler", "Scrapers", "Multi-CV Match", "Auto-Apply"],
     },
     {
-      id: "cafeops",
-      name: "CaféOps ERP",
-      role: "Restaurant and café operations",
-      region: "India",
-      status: "live",
-      version: "cafeops/v1.1",
+      id: "outreach-plane",
+      name: "Recruiter Outreach & Audit",
+      role: "Automated direct email pipeline",
+      region: "Per-tenant isolated",
+      status: "active",
+      version: "worker/outreach",
       branchSide: "right",
       summary:
-        "Restaurant and café ERP built for the Indian market. Deliberately repositioned against Petpooja as the higher-value operating bundle instead of competing in a race to the lowest sticker price.",
+        "Automated applications alone get lost in portals. Alongside submissions, the platform sends direct recruiter emails tailored to the matched role, user profile, and selected CV — with clean execution history.",
       details: [
-        "Unified POS, inventory deduction, purchasing, and shift accounting",
-        "Bundle economics engineered for higher operational value per outlet",
-        "Fast counter workflows backed by resilient queue synchronization",
+        "Automated recruiter email outreach tied to matched listings and preferences",
+        "Controlled send pacing to protect sender reputation and deliverability",
+        "Traceable audit log recording timestamps, target role, and CV version sent",
       ],
-      stack: ["POS + Inventory", "Multi-outlet", "Value Bundle", "Lyncs"],
+      stack: ["Recruiter Mail", "Send Pacing", "Audit Log", "SaaS Billing"],
     },
   ] satisfies PlatformProduct[],
 };
 
 export const CLIENT_WORK_CONTENT = {
-  heading: "Client and side work",
-  lead: "Smaller builds outside the core platform. Select any project to inspect the implementation.",
+  heading: "Selected live work and mindset",
+  lead: "Three production sites showing how I think about domain constraints, motion choreography, and restraint. Select any build to read the full mindset and implementation.",
   items: [
+    {
+      id: "avk-firms",
+      name: "AVK Law Chambers",
+      domain: "avklawchambers.in",
+      url: "https://avklawchambers.in",
+      category: "Legal practice — Lucknow, India",
+      year: "2025",
+      summary:
+        "A full-service law firm site covering civil and criminal litigation, matrimonial law, cyber crime, GST taxation, and negotiation — built for authority without marketing noise.",
+      mindset:
+        "High-stakes trust comes from restraint, compliance, and legibility — never sales hype.",
+      caseStudy: {
+        mindset:
+          "Someone searching for litigation, cyber-crime defense, or tax representation is rarely looking to be entertained. I stripped out agency theatrics completely and treated Indian advocate non-solicitation rules as a core design constraint rather than an afterthought disclaimer. The interface behaves like a composed chambers front desk: calm, structured, informational, and unambiguous.",
+        architecture:
+          "Semantic HTML hierarchy separating Civil and Criminal Litigation, Matrimonial and Family Law, Cyber Crime and Digital Offenses, GST and Taxation, and Negotiation and Investigation into scannable pathways. Built for fast static delivery, accessible reading measures, and explicit Bar-compliant informational framing before any client initiates contact.",
+        outcome:
+          "A credible digital presence that respects legal ethics, surfaces practice fit in seconds, and lets the firm's work speak without shouting.",
+      },
+      stack: ["Next.js", "TypeScript", "Static SSG", "Compliance UX"],
+      previewKind: "avk",
+      previewAlt:
+        "Schematic diagram of AVK Law Chambers practice areas and Bar-compliant informational routing",
+    },
     {
       id: "alphamax",
       name: "Alphamax",
-      category: "Event venue site",
+      domain: "alphamx.axevour.com",
+      url: "https://alphamx.axevour.com",
+      category: "Interactive web experience",
       year: "2026",
       summary:
-        "Cinematic event-venue website anchored by GSAP ScrollTrigger video sections modeled after the pacing of the GTA VI pre-order site.",
+        "Cinematic scroll-driven experience anchored by GSAP ScrollTrigger video chapters, engineered with the pacing and visual confidence of the GTA VI pre-order site.",
+      mindset:
+        "Treat scroll position as a deterministic playback timeline, not a bag of random effects.",
       caseStudy: {
-        brief:
-          "The venue needed a web presence that conveyed physical scale before a booking inquiry ever landed. Standard gallery grids flattened the room into interchangeable thumbnails.",
+        mindset:
+          "Heavy animation sites usually fail for the same reason: effects layered on top of a weak layout with no pacing budget. For alphamx.axevour.com, my mindset was choreography first — decide the exact handful of transitions that carry physical scale and mood, cut everything decorative, and make every frame feel weighted to the user's scroll wheel.",
         architecture:
-          "Scroll-pinned video chapters driven by GSAP ScrollTrigger scrub timelines, lazy-loaded media segments, and strict GPU-composited transforms to keep playback steady across desktop and mobile viewports.",
+          "Scroll-pinned chapter sequences wired through GSAP ScrollTrigger scrub timelines, progressive media loading so initial paint stays responsive, and strictly GPU-composited properties to avoid layout thrashing on desktop and mobile viewports.",
         outcome:
-          "A continuous scroll experience that frames the venue as a staged arrival rather than a brochure.",
+          "A staged arrival experience that holds theatrical pacing without stalling, flickering, or hiding the content behind unnecessary loading gates.",
       },
-      stack: ["Next.js", "GSAP ScrollTrigger", "Scrubbed Video"],
+      stack: ["Next.js", "GSAP ScrollTrigger", "Scrubbed Video", "Axevour"],
       previewKind: "alphamax",
       previewAlt:
-        "Schematic diagram of Alphamax scroll-scrubbed cinematic video timeline sections",
+        "Schematic diagram of alphamx.axevour.com scroll-scrubbed cinematic video timeline sections",
     },
     {
-      id: "invitation-generator",
-      name: "Invitation Website Generator",
-      category: "Multi-event web app",
+      id: "sunlight",
+      name: "Sunlight",
+      domain: "sunlight.axevour.com",
+      url: "https://sunlight.axevour.com",
+      category: "Axevour production build",
       year: "2026",
       summary:
-        "One codebase serving many weddings, engineered so every page section mounts only when its underlying event data exists.",
+        "A lean production web build deployed under Axevour, driven by one rule: every section earns its place from real data and renders with zero dead weight.",
+      mindset:
+        "Ship fast by keeping architecture honest — zero bloated CMS layers, zero empty placeholder shells.",
       caseStudy: {
-        brief:
-          "Every wedding needs a different combination of schedule blocks, travel guidance, galleries, and RSVP fields. Maintaining custom forks per couple quickly became brittle.",
+        mindset:
+          "Too many client web builds drag in heavy frameworks, generic card grids, and half-filled template blocks that look identical across industries. On sunlight.axevour.com, I focused on structural honesty: clean visual hierarchy, crisp typographic rhythm, and conditional rendering where sections appear strictly when real content supports them.",
         architecture:
-          "A single schema-driven application reading per-event configuration manifests. Conditional section boundaries omit empty modules cleanly without leaving awkward gaps, dead nav links, or placeholder copy.",
+          "Modular component architecture deployed cleanly under the Axevour subdomain infrastructure, keeping presentation decoupled from structured content so updates ship in minutes without brittle forks or redundant boilerplate.",
         outcome:
-          "New event microsites spin up from structured data alone while keeping each invitation tailored to the host.",
+          "A sharp, fast-loading production deployment with maintainable foundations and clear visual identity — built to be edited and scaled without rewriting.",
       },
-      stack: ["React", "TypeScript", "Schema-driven UI"],
-      previewKind: "invitation",
+      stack: ["React", "TypeScript", "Modular UI", "Axevour"],
+      previewKind: "sunlight",
       previewAlt:
-        "Schematic diagram showing one generator core conditionally rendering wedding sections from event data",
-    },
-    {
-      id: "avk-firms",
-      name: "AVK Firms",
-      category: "Law practice site",
-      year: "2025",
-      summary:
-        "Restrained web architecture for a law practice, prioritizing legibility, authority, and direct consultation routing.",
-      caseStudy: {
-        brief:
-          "Legal prospects arrive looking for clarity and competence, not marketing ornament. The firm needed practice areas structured so visitors can evaluate fit in seconds.",
-        architecture:
-          "Semantic HTML hierarchy, fast static delivery, accessible typography tuned for long-form reading, and unambiguous contact paths scoped by practice focus.",
-        outcome:
-          "A composed digital front desk aligned with how a serious legal practice communicates.",
-      },
-      stack: ["Next.js", "TypeScript", "Static SSG"],
-      previewKind: "avk",
-      previewAlt:
-        "Schematic diagram of AVK Firms practice-area hierarchy and consultation routing",
+        "Schematic diagram of sunlight.axevour.com modular schema-driven production build architecture",
     },
   ] satisfies ClientWorkItem[],
 };
 
 export const BUILDING_NOW_CONTENT = {
   heading: "Building now",
-  lead: "Two systems currently in progress. Neither is shipped yet — listed here as active work in motion.",
+  lead: "Active work currently in motion — stated plainly as in-progress builds, not finished claims.",
   items: [
     {
-      id: "career-360",
-      name: "Career 360",
-      status: "in progress",
-      region: "Global",
+      id: "job-assistant-scale",
+      name: "Job Assistant Platform — v2 engine",
+      status: "live / iterating",
+      region: "SaaS",
       summary:
-        "An auto-apply job-search assistant focused on turning repetitive application workflows into a structured, trackable pipeline.",
-      note: "Active prototype — not a shipped product.",
-      stack: ["Automation", "Workflow Engine", "TypeScript"],
+        "Hardening the 24-hour automated scraping, multi-CV scoring, auto-apply execution, and recruiter-email deliverability loops to support higher user concurrency with clean retry tracking.",
+      note: "Core SaaS released; scaling queue reliability and match precision.",
+      stack: ["BullMQ", "Redis", "Scrapers", "Email Pipelines"],
     },
     {
       id: "uae-legal-ai",
@@ -301,7 +389,7 @@ export const BUILDING_NOW_CONTENT = {
 
 export const CONTACT_CONTENT = {
   heading: "Start a conversation",
-  lead: "Available for systems architecture, multi-tenant product engineering, and direct technical leadership.",
+  lead: "Available for systems architecture, automated SaaS engineering, and high-craft production web builds.",
   emailAction: "Email me",
   callAction: "Book a call",
 };

@@ -3,15 +3,20 @@
 import { useEffect, useState } from "react";
 import { SITE_META } from "@/data/portfolio";
 
-const NAV_ITEMS = [
-  { href: "#the-build", label: "The build" },
-  { href: "#the-platform", label: "The platform" },
-  { href: "#work", label: "Work" },
-  { href: "#building-now", label: "Now" },
-];
+interface SiteHeaderProps {
+  showStack?: boolean;
+}
 
-export function SiteHeader() {
+export function SiteHeader({ showStack = false }: SiteHeaderProps) {
   const [scrolled, setScrolled] = useState(false);
+
+  const navItems = [
+    { href: "#the-build", label: "The build" },
+    { href: "#the-platform", label: "The system" },
+    ...(showStack ? [{ href: "#tech-stack", label: "Stack" }] : []),
+    { href: "#work", label: "Work" },
+    { href: "#building-now", label: "Now" },
+  ];
 
   useEffect(() => {
     const onScroll = () => {
@@ -48,7 +53,7 @@ export function SiteHeader() {
           aria-label="Primary navigation"
           className="hidden items-center gap-7 md:flex"
         >
-          {NAV_ITEMS.map((item) => (
+          {navItems.map((item) => (
             <a
               key={item.href}
               href={item.href}

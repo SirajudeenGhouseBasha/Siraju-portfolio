@@ -94,11 +94,11 @@ export function PlatformSection() {
   const sectionRef = useRef<HTMLElement>(null);
   const desktopStageRef = useRef<HTMLDivElement>(null);
   const hubWrapRef = useRef<HTMLDivElement>(null);
-  const bloomWrapRef = useRef<HTMLDivElement>(null);
-  const cafeopsWrapRef = useRef<HTMLDivElement>(null);
+  const applyWrapRef = useRef<HTMLDivElement>(null);
+  const outreachWrapRef = useRef<HTMLDivElement>(null);
   const connectorSvgRef = useRef<SVGSVGElement>(null);
 
-  const [bloom, cafeops] = PLATFORM_CONTENT.branches;
+  const [applyEngine, outreachPlane] = PLATFORM_CONTENT.branches;
 
   useEffect(() => {
     registerGsapPlugins();
@@ -120,17 +120,17 @@ export function PlatformSection() {
         const leftNode = svg?.querySelector<SVGCircleElement>("[data-node-left]");
         const rightNode = svg?.querySelector<SVGCircleElement>("[data-node-right]");
 
-        const bloomEl = bloomWrapRef.current;
-        const cafeopsEl = cafeopsWrapRef.current;
+        const leftBranchEl = applyWrapRef.current;
+        const rightBranchEl = outreachWrapRef.current;
         const hubEl = hubWrapRef.current;
 
-        if (!leftPath || !rightPath || !bloomEl || !cafeopsEl || !hubEl) return;
+        if (!leftPath || !rightPath || !leftBranchEl || !rightBranchEl || !hubEl) return;
 
-        // Initial compacted state radiating from Lyncs center
+        // Initial compacted state radiating from the Job Assistant core
         gsap.set([leftPath, rightPath], { drawSVG: "0%" });
         gsap.set([leftNode, rightNode], { opacity: 0, scale: 0.4, transformOrigin: "center" });
-        gsap.set(bloomEl, { x: 110, y: -56, opacity: 0.12, scale: 0.94 });
-        gsap.set(cafeopsEl, { x: -110, y: -56, opacity: 0.12, scale: 0.94 });
+        gsap.set(leftBranchEl, { x: 110, y: -56, opacity: 0.12, scale: 0.94 });
+        gsap.set(rightBranchEl, { x: -110, y: -56, opacity: 0.12, scale: 0.94 });
         gsap.set(hubEl, { scale: 1 });
 
         const tl = gsap.timeline({
@@ -173,7 +173,7 @@ export function PlatformSection() {
             0.48
           )
           .to(
-            bloomEl,
+            leftBranchEl,
             {
               x: 0,
               y: 0,
@@ -185,7 +185,7 @@ export function PlatformSection() {
             0.15
           )
           .to(
-            cafeopsEl,
+            rightBranchEl,
             {
               x: 0,
               y: 0,
@@ -234,7 +234,7 @@ export function PlatformSection() {
           className="mt-12 hidden lg:block"
         >
           <div className="relative pt-4 pb-6">
-            {/* Pinned Lyncs Hub */}
+            {/* Pinned Job Assistant Platform Hub */}
             <div ref={hubWrapRef} className="relative z-20 mx-auto max-w-2xl">
               <ProductSpecPanel product={PLATFORM_CONTENT.hub} isHub />
             </div>
@@ -287,13 +287,13 @@ export function PlatformSection() {
               </svg>
             </div>
 
-            {/* Two product branches animating outward */}
+            {/* Two subsystem planes animating outward */}
             <div className="relative z-20 grid grid-cols-2 gap-10">
-              <div ref={bloomWrapRef} className="will-change-transform">
-                <ProductSpecPanel product={bloom} />
+              <div ref={applyWrapRef} className="will-change-transform">
+                <ProductSpecPanel product={applyEngine} />
               </div>
-              <div ref={cafeopsWrapRef} className="will-change-transform">
-                <ProductSpecPanel product={cafeops} />
+              <div ref={outreachWrapRef} className="will-change-transform">
+                <ProductSpecPanel product={outreachPlane} />
               </div>
             </div>
           </div>
@@ -317,14 +317,14 @@ export function PlatformSection() {
                 className="absolute -left-6 top-8 h-px w-6 bg-brass"
                 aria-hidden="true"
               />
-              <ProductSpecPanel product={bloom} />
+              <ProductSpecPanel product={applyEngine} />
             </div>
             <div className="relative">
               <span
                 className="absolute -left-6 top-8 h-px w-6 bg-slate-teal"
                 aria-hidden="true"
               />
-              <ProductSpecPanel product={cafeops} />
+              <ProductSpecPanel product={outreachPlane} />
             </div>
           </div>
         </div>

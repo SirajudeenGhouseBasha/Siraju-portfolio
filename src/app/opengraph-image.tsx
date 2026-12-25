@@ -8,7 +8,7 @@ export const size = {
 export const contentType = "image/png";
 
 export const alt =
-  "Sirajudeen — I design systems. Then I build all of them myself. Lyncs multi-tenant platform powering Bloom LMS and CaféOps ERP.";
+  "Sirajudeen — I design systems. Then I build all of them myself. Automated 24-hour Job Assistant SaaS and production web builds.";
 
 export default function OpenGraphImage() {
   return new ImageResponse(
@@ -28,7 +28,6 @@ export default function OpenGraphImage() {
           border: "1px solid #28323F",
         }}
       >
-        {/* Subtle top accent bar */}
         <div
           style={{
             display: "flex",
@@ -54,13 +53,12 @@ export default function OpenGraphImage() {
           </span>
         </div>
 
-        {/* Main Headline */}
         <div
           style={{
             display: "flex",
             flexDirection: "column",
             gap: "24px",
-            maxWidth: "880px",
+            maxWidth: "900px",
           }}
         >
           <div
@@ -79,15 +77,14 @@ export default function OpenGraphImage() {
               fontSize: "26px",
               lineHeight: 1.4,
               color: "#98A3B0",
-              maxWidth: "740px",
+              maxWidth: "780px",
             }}
           >
-            One developer. One multi-tenant platform. Two products live in two
-            countries.
+            Multi-tenant infrastructure, automated SaaS workflows, and
+            production web builds shipped solo.
           </div>
         </div>
 
-        {/* Architecture footer strip */}
         <div
           style={{
             display: "flex",
@@ -107,7 +104,7 @@ export default function OpenGraphImage() {
               backgroundColor: "#181E27",
             }}
           >
-            lyncs-core
+            job-assistant-saas
           </div>
           <div
             style={{ width: "36px", height: "2px", backgroundColor: "#C98A2E" }}
@@ -119,7 +116,7 @@ export default function OpenGraphImage() {
               color: "#E7E5E0",
             }}
           >
-            bloom-lms (gulf)
+            24h auto-apply
           </div>
           <div
             style={{ width: "24px", height: "2px", backgroundColor: "#4C7A86" }}
@@ -131,7 +128,7 @@ export default function OpenGraphImage() {
               color: "#E7E5E0",
             }}
           >
-            cafeops-erp (india)
+            recruiter-mail
           </div>
         </div>
       </div>

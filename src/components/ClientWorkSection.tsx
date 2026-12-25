@@ -9,6 +9,10 @@ import {
   prefersReducedMotion,
 } from "@/lib/gsap";
 
+interface ClientWorkSectionProps {
+  tone?: "light" | "dark";
+}
+
 function WorkSchematic({ item }: { item: ClientWorkItem }) {
   if (item.previewKind === "alphamax") {
     return (
@@ -28,12 +32,12 @@ function WorkSchematic({ item }: { item: ClientWorkItem }) {
         <line x1="228" y1="60" x2="240" y2="60" stroke="#C98A2E" strokeWidth="1.5" />
         <text x="38" y="64" fill="#98A3B0" fontFamily="var(--font-ibm-plex-mono), monospace" fontSize="9">ch-01 intro</text>
         <text x="145" y="64" fill="#E7E5E0" fontFamily="var(--font-ibm-plex-mono), monospace" fontSize="9">ch-02 scrub</text>
-        <text x="252" y="64" fill="#98A3B0" fontFamily="var(--font-ibm-plex-mono), monospace" fontSize="9">ch-03 hall</text>
+        <text x="252" y="64" fill="#98A3B0" fontFamily="var(--font-ibm-plex-mono), monospace" fontSize="9">ch-03 scene</text>
       </svg>
     );
   }
 
-  if (item.previewKind === "invitation") {
+  if (item.previewKind === "sunlight") {
     return (
       <svg
         viewBox="0 0 360 120"
@@ -43,20 +47,20 @@ function WorkSchematic({ item }: { item: ClientWorkItem }) {
         className="h-full w-full"
       >
         <rect x="0" y="0" width="360" height="120" fill="#12161C" />
-        <rect x="24" y="38" width="98" height="44" fill="#181E27" stroke="#C98A2E" strokeWidth="1.4" />
-        <text x="38" y="64" fill="#E7E5E0" fontFamily="var(--font-ibm-plex-mono), monospace" fontSize="9">event-schema</text>
+        <rect x="24" y="38" width="102" height="44" fill="#181E27" stroke="#C98A2E" strokeWidth="1.4" />
+        <text x="38" y="64" fill="#E7E5E0" fontFamily="var(--font-ibm-plex-mono), monospace" fontSize="9">content-data</text>
 
-        <path d="M122 60 L164 60 L164 26 L194 26" stroke="#4C7A86" strokeWidth="1.2" />
-        <path d="M122 60 L194 60" stroke="#C98A2E" strokeWidth="1.2" />
-        <path d="M122 60 L164 60 L164 94 L194 94" stroke="#28323F" strokeWidth="1.2" strokeDasharray="3 4" />
+        <path d="M126 60 L166 60 L166 26 L194 26" stroke="#4C7A86" strokeWidth="1.2" />
+        <path d="M126 60 L194 60" stroke="#C98A2E" strokeWidth="1.2" />
+        <path d="M126 60 L166 60 L166 94 L194 94" stroke="#28323F" strokeWidth="1.2" strokeDasharray="3 4" />
 
-        <rect x="194" y="12" width="140" height="28" fill="#181E27" stroke="#4C7A86" strokeWidth="1.2" />
-        <rect x="194" y="46" width="140" height="28" fill="#181E27" stroke="#C98A2E" strokeWidth="1.2" />
-        <rect x="194" y="80" width="140" height="28" fill="#12161C" stroke="#28323F" strokeWidth="1" strokeDasharray="3 3" />
+        <rect x="194" y="12" width="142" height="28" fill="#181E27" stroke="#4C7A86" strokeWidth="1.2" />
+        <rect x="194" y="46" width="142" height="28" fill="#181E27" stroke="#C98A2E" strokeWidth="1.2" />
+        <rect x="194" y="80" width="142" height="28" fill="#12161C" stroke="#28323F" strokeWidth="1" strokeDasharray="3 3" />
 
-        <text x="208" y="30" fill="#E7E5E0" fontFamily="var(--font-ibm-plex-mono), monospace" fontSize="9">schedule [rendered]</text>
-        <text x="208" y="64" fill="#E7E5E0" fontFamily="var(--font-ibm-plex-mono), monospace" fontSize="9">rsvp [rendered]</text>
-        <text x="208" y="98" fill="#98A3B0" fontFamily="var(--font-ibm-plex-mono), monospace" fontSize="9">travel [omitted]</text>
+        <text x="208" y="30" fill="#E7E5E0" fontFamily="var(--font-ibm-plex-mono), monospace" fontSize="9">module [active]</text>
+        <text x="208" y="64" fill="#E7E5E0" fontFamily="var(--font-ibm-plex-mono), monospace" fontSize="9">layout [lean]</text>
+        <text x="208" y="98" fill="#98A3B0" fontFamily="var(--font-ibm-plex-mono), monospace" fontSize="9">empty [omitted]</text>
       </svg>
     );
   }
@@ -70,23 +74,27 @@ function WorkSchematic({ item }: { item: ClientWorkItem }) {
       className="h-full w-full"
     >
       <rect x="0" y="0" width="360" height="120" fill="#12161C" />
-      <rect x="24" y="22" width="140" height="22" fill="#181E27" stroke="#4C7A86" strokeWidth="1.2" />
-      <rect x="24" y="50" width="140" height="22" fill="#181E27" stroke="#4C7A86" strokeWidth="1.2" />
-      <rect x="24" y="78" width="140" height="22" fill="#181E27" stroke="#4C7A86" strokeWidth="1.2" />
-      <path d="M164 33 L210 61 M164 61 L210 61 M164 89 L210 61" stroke="#4C7A86" strokeWidth="1.2" />
-      <rect x="210" y="38" width="126" height="46" fill="#181E27" stroke="#C98A2E" strokeWidth="1.4" />
-      <text x="36" y="36" fill="#98A3B0" fontFamily="var(--font-ibm-plex-mono), monospace" fontSize="9">litigation</text>
-      <text x="36" y="64" fill="#98A3B0" fontFamily="var(--font-ibm-plex-mono), monospace" fontSize="9">corporate</text>
-      <text x="36" y="92" fill="#98A3B0" fontFamily="var(--font-ibm-plex-mono), monospace" fontSize="9">advisory</text>
-      <text x="226" y="65" fill="#E7E5E0" fontFamily="var(--font-ibm-plex-mono), monospace" fontSize="9">consultation</text>
+      <rect x="22" y="16" width="142" height="20" fill="#181E27" stroke="#4C7A86" strokeWidth="1.2" />
+      <rect x="22" y="40" width="142" height="20" fill="#181E27" stroke="#4C7A86" strokeWidth="1.2" />
+      <rect x="22" y="64" width="142" height="20" fill="#181E27" stroke="#4C7A86" strokeWidth="1.2" />
+      <rect x="22" y="88" width="142" height="20" fill="#181E27" stroke="#4C7A86" strokeWidth="1.2" />
+      <path d="M164 26 L208 60 M164 50 L208 60 M164 74 L208 60 M164 98 L208 60" stroke="#4C7A86" strokeWidth="1.2" />
+      <rect x="208" y="34" width="130" height="52" fill="#181E27" stroke="#C98A2E" strokeWidth="1.4" />
+      <text x="34" y="29" fill="#98A3B0" fontFamily="var(--font-ibm-plex-mono), monospace" fontSize="8.5">civil / criminal</text>
+      <text x="34" y="53" fill="#98A3B0" fontFamily="var(--font-ibm-plex-mono), monospace" fontSize="8.5">matrimonial</text>
+      <text x="34" y="77" fill="#98A3B0" fontFamily="var(--font-ibm-plex-mono), monospace" fontSize="8.5">cyber crime</text>
+      <text x="34" y="101" fill="#98A3B0" fontFamily="var(--font-ibm-plex-mono), monospace" fontSize="8.5">gst / taxation</text>
+      <text x="220" y="56" fill="#E7E5E0" fontFamily="var(--font-ibm-plex-mono), monospace" fontSize="9">chambers desk</text>
+      <text x="220" y="72" fill="#98A3B0" fontFamily="var(--font-ibm-plex-mono), monospace" fontSize="8">non-solicitation</text>
     </svg>
   );
 }
 
-export function ClientWorkSection() {
+export function ClientWorkSection({ tone = "light" }: ClientWorkSectionProps) {
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const railRef = useRef<HTMLDivElement>(null);
   const flipStateRef = useRef<Flip.FlipState | null>(null);
+  const isDark = tone === "dark";
 
   useEffect(() => {
     registerGsapPlugins();
@@ -143,18 +151,32 @@ export function ClientWorkSection() {
     <section
       id="work"
       aria-labelledby="work-heading"
-      className="instrument-grid-light bg-fog py-24 text-graphite sm:py-28"
+      className={`py-24 sm:py-28 ${
+        isDark
+          ? "instrument-grid-dark bg-graphite text-ink-light"
+          : "instrument-grid-light bg-fog text-graphite"
+      }`}
     >
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
-        <div className="flex flex-col justify-between gap-4 border-b border-fog-line pb-8 md:flex-row md:items-end">
+        <div
+          className={`flex flex-col justify-between gap-4 border-b pb-8 md:flex-row md:items-end ${
+            isDark ? "border-graphite-line" : "border-fog-line"
+          }`}
+        >
           <div className="max-w-2xl">
             <h2
               id="work-heading"
-              className="font-display text-[clamp(1.85rem,3.4vw,2.7rem)] leading-[1.08] font-semibold tracking-[-0.025em] text-graphite"
+              className={`font-display text-[clamp(1.85rem,3.4vw,2.7rem)] leading-[1.08] font-semibold tracking-[-0.025em] ${
+                isDark ? "text-ink-light" : "text-graphite"
+              }`}
             >
               {CLIENT_WORK_CONTENT.heading}
             </h2>
-            <p className="measure-copy mt-3 text-[0.98rem] leading-[1.6] text-fog-muted">
+            <p
+              className={`measure-copy mt-3 text-[0.98rem] leading-[1.6] ${
+                isDark ? "text-ink-muted" : "text-fog-muted"
+              }`}
+            >
               {CLIENT_WORK_CONTENT.lead}
             </p>
           </div>
@@ -163,7 +185,11 @@ export function ClientWorkSection() {
             <button
               type="button"
               onClick={() => handleSelect(null)}
-              className="self-start border border-fog-line px-4 py-2 font-mono text-xs text-graphite transition-colors hover:border-graphite md:self-auto"
+              className={`self-start border px-4 py-2 font-mono text-xs transition-colors md:self-auto ${
+                isDark
+                  ? "border-graphite-line text-ink-light hover:border-brass hover:text-brass"
+                  : "border-fog-line text-graphite hover:border-graphite"
+              }`}
             >
               Close case study
             </button>
@@ -184,8 +210,12 @@ export function ClientWorkSection() {
                 data-flip-card
                 className={`border transition-colors ${
                   isSelected
-                    ? "border-graphite bg-fog-surface md:col-span-3 md:order-first"
-                    : "border-fog-line bg-fog hover:border-slate-teal"
+                    ? isDark
+                      ? "border-brass/75 bg-graphite-surface md:col-span-3 md:order-first"
+                      : "border-graphite bg-fog-surface md:col-span-3 md:order-first"
+                    : isDark
+                      ? "border-graphite-line bg-graphite-surface/75 hover:border-slate-teal-bright"
+                      : "border-fog-line bg-fog hover:border-slate-teal"
                 }`}
               >
                 <div
@@ -201,18 +231,58 @@ export function ClientWorkSection() {
                     </div>
 
                     <div className="flex items-baseline justify-between gap-3">
-                      <h3 className="font-display text-xl font-semibold tracking-[-0.02em] text-graphite">
+                      <h3
+                        className={`font-display text-xl font-semibold tracking-[-0.02em] ${
+                          isDark ? "text-ink-light" : "text-graphite"
+                        }`}
+                      >
                         {item.name}
                       </h3>
-                      <span className="tabular-nums font-mono text-[11px] text-fog-muted">
+                      <span
+                        className={`tabular-nums font-mono text-[11px] ${
+                          isDark ? "text-ink-muted" : "text-fog-muted"
+                        }`}
+                      >
                         {item.year}
                       </span>
                     </div>
 
-                    <p className="mt-1 text-xs text-slate-teal">{item.category}</p>
+                    <div className="mt-1 flex flex-wrap items-center justify-between gap-2">
+                      <p
+                        className={`text-xs ${
+                          isDark ? "text-slate-teal-bright" : "text-slate-teal"
+                        }`}
+                      >
+                        {item.category}
+                      </p>
+                      <a
+                        href={item.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className={`font-mono text-[11px] underline underline-offset-4 transition-colors hover:text-brass hover:decoration-brass ${
+                          isDark
+                            ? "text-ink-light decoration-graphite-line"
+                            : "text-graphite decoration-fog-line"
+                        }`}
+                      >
+                        {item.domain}
+                      </a>
+                    </div>
 
-                    <p className="measure-copy mt-3 text-sm leading-[1.6] text-fog-muted">
+                    <p
+                      className={`measure-copy mt-3 text-sm leading-[1.6] ${
+                        isDark ? "text-ink-muted" : "text-fog-muted"
+                      }`}
+                    >
                       {item.summary}
+                    </p>
+
+                    <p
+                      className={`mt-3 border-l-2 border-brass pl-3 text-xs leading-[1.55] ${
+                        isDark ? "text-ink-light/90" : "text-graphite"
+                      }`}
+                    >
+                      {item.mindset}
                     </p>
 
                     <ul
@@ -222,7 +292,11 @@ export function ClientWorkSection() {
                       {item.stack.map((tech) => (
                         <li
                           key={tech}
-                          className="border border-fog-line px-2 py-0.5 font-mono text-[11px] text-graphite"
+                          className={`border px-2 py-0.5 font-mono text-[11px] ${
+                            isDark
+                              ? "border-graphite-line bg-graphite text-ink-muted"
+                              : "border-fog-line text-graphite"
+                          }`}
                         >
                           {tech}
                         </li>
@@ -231,21 +305,33 @@ export function ClientWorkSection() {
                   </div>
 
                   {isSelected ? (
-                    <div className="flex flex-col justify-between border-t border-fog-line pt-6 lg:col-span-7 lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0">
+                    <div
+                      className={`flex flex-col justify-between border-t pt-6 lg:col-span-7 lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0 ${
+                        isDark ? "border-graphite-line" : "border-fog-line"
+                      }`}
+                    >
                       <div className="space-y-5">
                         <div>
                           <h4 className="font-mono text-xs text-brass">
-                            Brief
+                            Mindset
                           </h4>
-                          <p className="measure-copy mt-1.5 text-sm leading-[1.65] text-graphite">
-                            {item.caseStudy.brief}
+                          <p
+                            className={`measure-copy mt-1.5 text-sm leading-[1.68] ${
+                              isDark ? "text-ink-light/90" : "text-graphite"
+                            }`}
+                          >
+                            {item.caseStudy.mindset}
                           </p>
                         </div>
                         <div>
                           <h4 className="font-mono text-xs text-brass">
                             Architecture
                           </h4>
-                          <p className="measure-copy mt-1.5 text-sm leading-[1.65] text-graphite">
+                          <p
+                            className={`measure-copy mt-1.5 text-sm leading-[1.68] ${
+                              isDark ? "text-ink-light/90" : "text-graphite"
+                            }`}
+                          >
                             {item.caseStudy.architecture}
                           </p>
                         </div>
@@ -253,32 +339,64 @@ export function ClientWorkSection() {
                           <h4 className="font-mono text-xs text-brass">
                             Outcome
                           </h4>
-                          <p className="measure-copy mt-1.5 text-sm leading-[1.65] text-graphite">
+                          <p
+                            className={`measure-copy mt-1.5 text-sm leading-[1.68] ${
+                              isDark ? "text-ink-light/90" : "text-graphite"
+                            }`}
+                          >
                             {item.caseStudy.outcome}
                           </p>
                         </div>
                       </div>
 
-                      <div className="mt-6 flex items-center justify-end border-t border-fog-line pt-4">
+                      <div
+                        className={`mt-6 flex flex-wrap items-center justify-between gap-3 border-t pt-4 ${
+                          isDark ? "border-graphite-line" : "border-fog-line"
+                        }`}
+                      >
+                        <a
+                          href={item.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className={`border px-4 py-2 font-mono text-xs transition-colors hover:border-brass hover:text-brass ${
+                            isDark
+                              ? "border-graphite-line text-ink-light"
+                              : "border-fog-line text-graphite"
+                          }`}
+                        >
+                          Visit {item.domain}
+                        </a>
                         <button
                           type="button"
                           onClick={() => handleSelect(null)}
                           aria-expanded="true"
-                          className="border border-graphite bg-graphite px-4 py-2 text-xs font-medium text-fog transition-colors hover:border-brass hover:bg-brass hover:text-graphite"
+                          className={`border px-4 py-2 text-xs font-medium transition-colors hover:border-brass hover:bg-brass hover:text-graphite ${
+                            isDark
+                              ? "border-ink-light bg-ink-light text-graphite"
+                              : "border-graphite bg-graphite text-fog"
+                          }`}
                         >
                           Collapse
                         </button>
                       </div>
                     </div>
                   ) : (
-                    <div className="mt-5 pt-4 border-t border-fog-line/80">
+                    <div
+                      className={`mt-5 border-t pt-4 ${
+                        isDark ? "border-graphite-line/80" : "border-fog-line/80"
+                      }`}
+                    >
                       <button
                         type="button"
                         onClick={() => handleSelect(item.id)}
                         aria-expanded="false"
-                        className="font-mono text-xs font-medium text-graphite underline decoration-slate-teal underline-offset-4 transition-colors hover:text-brass hover:decoration-brass"
+                        className={`font-mono text-xs font-medium underline underline-offset-4 transition-colors hover:text-brass hover:decoration-brass ${
+                          isDark
+                            ? "text-ink-light decoration-slate-teal-bright"
+                            : "text-graphite decoration-slate-teal"
+                        }`}
                       >
-                        Read case study
+                        Read mindset & architecture
                       </button>
                     </div>
                   )}
