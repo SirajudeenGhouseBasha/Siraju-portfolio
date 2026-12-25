@@ -57,7 +57,7 @@ function WorkSchematic({ item }: { item: ClientWorkItem }) {
         <text x="28" y="40" fill="#E7E5E0" fontFamily="var(--font-ibm-plex-mono), monospace" fontSize="8.5">predesigned (stock)</text>
         <line x1="146" y1="36" x2="180" y2="36" stroke="#4C7A86" strokeWidth="1.2" />
         <rect x="180" y="20" width="160" height="32" fill="#181E27" stroke="#4C7A86" strokeWidth="1.2" />
-        <text x="192" y="40" fill="#98A3B0" fontFamily="var(--font-ibm-plex-mono), monospace" fontSize="8">PENDING -> PAID -> SHIPPED</text>
+        <text x="192" y="40" fill="#98A3B0" fontFamily="var(--font-ibm-plex-mono), monospace" fontSize="8">PENDING -&gt; PAID -&gt; SHIPPED</text>
 
         <rect x="18" y="68" width="128" height="32" fill="#181E27" stroke="#C98A2E" strokeWidth="1.4" />
         <text x="32" y="88" fill="#E7E5E0" fontFamily="var(--font-ibm-plex-mono), monospace" fontSize="8.5">custom (mockup)</text>
