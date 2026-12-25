@@ -1,0 +1,149 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-graphite: #12161c;
+  --color-graphite-deep: #0d1015;
+  --color-graphite-surface: #181e27;
+  --color-graphite-line: #28323f;
+  --color-fog: #e7e5e0;
+  --color-fog-surface: #dfdcd5;
+  --color-fog-line: #c9c5bc;
+  --color-fog-muted: #4a535e;
+  --color-brass: #c98a2e;
+  --color-brass-soft: #d99f47;
+  --color-slate-teal: #4c7a86;
+  --color-slate-teal-bright: #679aa7;
+  --color-ink-light: #e7e5e0;
+  --color-ink-muted: #98a3b0;
+
+  --font-display: var(--font-schibsted-grotesk), system-ui, sans-serif;
+  --font-sans: var(--font-ibm-plex-sans), system-ui, sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), ui-monospace, monospace;
+}
+
+:root {
+  color-scheme: dark;
+  --surface-dark: #12161c;
+  --surface-light: #e7e5e0;
+  --signal-brass: #c98a2e;
+  --signal-teal: #4c7a86;
+}
+
+html {
+  background-color: var(--surface-dark);
+  color: #e7e5e0;
+  scroll-behavior: auto;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--surface-dark);
+  color: #e7e5e0;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* Custom precision cursor only on fine pointers when active */
+@media (hover: hover) and (pointer: fine) {
+  body.has-custom-cursor,
+  body.has-custom-cursor a,
+  body.has-custom-cursor button,
+  body.has-custom-cursor [role="button"] {
+    cursor: none;
+  }
+}
+
+/* Accessible visible focus rings tuned per surface */
+:focus-visible {
+  outline: 2px solid var(--signal-brass);
+  outline-offset: 3px;
+}
+
+::selection {
+  background-color: rgba(201, 138, 46, 0.32);
+  color: #f4f2ed;
+}
+
+/* Subtle instrument-panel drafting grid */
+.instrument-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(76, 122, 134, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(76, 122, 134, 0.08) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.instrument-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(18, 22, 28, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(18, 22, 28, 0.055) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* SplitText mask overflow protection */
+.split-line-mask {
+  overflow: hidden;
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+
+/* Respect reduced motion cleanly without hiding text */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+
+  .custom-cursor-layer {
+    display: none !important;
+  }
+}
+
+/* Skip-to-content link */
+.skip-link {
+  position: fixed;
+  top: -100%;
+  left: 1rem;
+  z-index: 100;
+  background: var(--signal-brass);
+  color: #12161c;
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  padding: 0.625rem 1rem;
+  transition: top 0.15s ease;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* Typography utilities */
+.font-display {
+  font-family: var(--font-display);
+}
+
+.measure-copy {
+  max-width: 64ch;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
