@@ -47,92 +47,13 @@ export interface InProgressItem {
   stack: string[];
 }
 
-export interface StackMatrixRow {
-  layer: string;
-  technologies: string[];
-  proof: string;
-}
-
-export const RECRUITER_CONTENT = {
-  title: "Sirajudeen — Recruiter Brief & Technical Stack",
-  description:
-    "Scannable technical profile for recruiters and hiring teams: stack matrix, shipped SaaS and production web builds, and solo engineering methodology.",
-  role: "Systems Architect & Solo SaaS Builder",
-  summary:
-    "Under-23 full-stack engineer who designs architecture, writes backend queues and databases, builds animated production interfaces, and deploys systems end to end without a team behind him.",
-  facts: [
-    { label: "Location", value: "India / UAE" },
-    { label: "Focus", value: "SaaS systems, backend automation, frontend craft" },
-    { label: "Core stack", value: "TypeScript / Node.js / PostgreSQL / Redis / Next.js" },
-    { label: "Availability", value: "Open to engineering & architecture roles" },
-  ],
-  stackHeading: "Technical stack and proof",
-  stackLead:
-    "Every technology below maps directly to a live system or architecture practice — no proficiency bars, no filler keywords.",
-  stackRows: [
-    {
-      layer: "Languages & core",
-      technologies: ["TypeScript", "JavaScript", "SQL", "HTML", "CSS"],
-      proof: "Typed service contracts, schema design, and semantic production interfaces across all builds.",
-    },
-    {
-      layer: "Backend & workers",
-      technologies: [
-        "Node.js",
-        "BullMQ",
-        "REST APIs",
-        "Scheduled Scrapers",
-        "Email Pipelines",
-      ],
-      proof: "Job Assistant Platform: automated 24-hour scrape, score, multi-CV apply, and recruiter email workers.",
-    },
-    {
-      layer: "Data & reliability",
-      technologies: [
-        "PostgreSQL",
-        "Redis",
-        "Idempotency Keys",
-        "Rate Limiting",
-        "Audit Logging",
-      ],
-      proof: "Per-user SaaS isolation, locks, duplicate-application guards, and CV-to-email traceability.",
-    },
-    {
-      layer: "Frontend & motion",
-      technologies: [
-        "Next.js 15",
-        "React 19",
-        "Tailwind CSS",
-        "GSAP",
-        "Lenis",
-      ],
-      proof: "alphamx.axevour.com (scrubbed video), avklawchambers.in (static SSG), sunlight.axevour.com.",
-    },
-    {
-      layer: "Architecture & ops",
-      technologies: [
-        "SOLID Boundaries",
-        "CAP Trade-offs",
-        "Static SSG",
-        "Accessibility",
-        "Compliance UX",
-        "Git / Vercel",
-      ],
-      proof: "35-section engineering reference, 9 adversarial revision cycles, Bar-compliant legal UX.",
-    },
-  ] satisfies StackMatrixRow[],
-  projectsHeading: "Shipped systems and live work",
-  projectsLead:
-    "Publicly shareable work only. Private client and current-employer systems are intentionally excluded.",
-};
-
 export const SITE_META = {
   name: "Sirajudeen",
   fullName: "Sirajudeen Ghouse Basha",
   title: "Sirajudeen — Systems Architect & Solo SaaS Builder",
   description:
     "I design systems, then build all of them myself. Builder of the automated 24-hour Job Assistant SaaS platform and production web systems including avklawchambers.in, alphamx.axevour.com, and sunlight.axevour.com.",
-  url: "https://sirajudeen.dev",
+  url: "https://siraju.axevour.com",
   email: "mailto:hello@sirajudeen.dev",
   emailLabel: "hello@sirajudeen.dev",
   bookingUrl: "https://cal.com/sirajudeen",
